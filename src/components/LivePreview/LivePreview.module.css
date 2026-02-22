@@ -1,0 +1,250 @@
+.preview {
+  padding: 24px;
+  min-height: 100%;
+}
+
+.previewInner {
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.header {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--resume-accent, var(--color-muted));
+}
+
+.name {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 22px;
+  letter-spacing: 0.02em;
+  margin: 0 0 8px;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.sectionTitle {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  color: var(--resume-accent, var(--color-muted));
+}
+
+.paragraph {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.entry {
+  margin-bottom: 16px;
+}
+
+.entry:last-child {
+  margin-bottom: 0;
+}
+
+.entryHead {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.entryTitle {
+  font-weight: 600;
+}
+
+.entryDates {
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.entrySub {
+  font-size: 13px;
+  color: var(--color-muted);
+  margin-top: 2px;
+}
+
+.entryDetails {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.skills {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.links {
+  display: flex;
+  gap: 16px;
+}
+
+.link {
+  font-size: 13px;
+  color: var(--resume-accent, var(--color-accent));
+}
+
+.projectCard {
+  margin-bottom: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-muted);
+}
+
+.projectCard:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.projectTitle {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.techPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.techPill {
+  font-size: 11px;
+  padding: 2px 8px;
+  background: var(--color-bg);
+  border: 1px solid var(--color-muted);
+  border-radius: 999px;
+  color: var(--color-text);
+}
+
+.projectLinks {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.skillsGroups {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skillGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.skillGroupLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-muted);
+}
+
+.skillPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skillPill {
+  font-size: 12px;
+  padding: 4px 10px;
+  background: var(--color-text);
+  color: var(--color-bg);
+  border-radius: 999px;
+}
+
+/* Modern: two-column, colored sidebar */
+.modernLayout {
+  display: grid;
+  grid-template-columns: 35% 1fr;
+  gap: 0;
+  min-height: 100%;
+}
+
+.sidebar {
+  background: var(--resume-sidebar-bg, var(--resume-accent, hsl(168, 60%, 40%)));
+  color: #fff;
+  padding: 20px 16px;
+}
+
+.sidebar .header {
+  border-bottom-color: rgba(255, 255, 255, 0.4);
+}
+
+.sidebar .sectionTitle {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.sidebar .contact {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.sidebar .skillGroupLabel {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.sidebar .skillPill {
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+}
+
+[data-template="modern"] .sectionTitle {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: var(--resume-accent, var(--color-text));
+}
+
+/* Minimal: sans-serif, no rules, generous whitespace */
+[data-template="minimal"] .previewInner {
+  font-size: 13px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+[data-template="minimal"] .name,
+[data-template="minimal"] .sectionTitle {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+[data-template="minimal"] .header {
+  border-bottom: none;
+  padding-bottom: 24px;
+  margin-bottom: 32px;
+}
+
+[data-template="minimal"] .section {
+  margin-bottom: 28px;
+}
+
+[data-template="minimal"] .name {
+  font-size: 20px;
+}
+
+/* Classic: horizontal rules between sections */
+[data-template="classic"] .section {
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--resume-accent, var(--color-muted));
+}
+
+[data-template="classic"] .section:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}

@@ -1,0 +1,45 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  padding: 0 24px;
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+.logo {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  color: var(--color-bg);
+  text-decoration: none;
+}
+
+.logo:hover {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.links {
+  display: flex;
+  gap: 40px;
+}
+
+.link,
+.linkActive {
+  font-size: 16px;
+  color: var(--color-bg);
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.link:hover {
+  opacity: 1;
+}
+
+.linkActive {
+  opacity: 1;
+  font-weight: 600;
+}

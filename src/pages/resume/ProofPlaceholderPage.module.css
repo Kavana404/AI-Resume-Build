@@ -1,0 +1,17 @@
+.wrapper {
+  max-width: 560px;
+}
+
+.title {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 24px;
+  letter-spacing: 0.02em;
+  margin: 0 0 16px;
+}
+
+.text {
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}

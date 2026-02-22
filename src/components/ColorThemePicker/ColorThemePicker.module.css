@@ -1,0 +1,35 @@
+.wrapper {
+  margin-bottom: 16px;
+}
+
+.label {
+  display: block;
+  font-size: 12px;
+  color: var(--color-muted);
+  margin-bottom: 8px;
+}
+
+.circles {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.circle,
+.circleActive {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.circle:hover {
+  filter: brightness(1.1);
+}
+
+.circleActive {
+  border-color: var(--color-text);
+  box-shadow: 0 0 0 2px var(--color-bg);
+}

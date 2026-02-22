@@ -1,0 +1,37 @@
+# Dependencies — do not upload to Git (run npm install after clone)
+node_modules/
+
+# Build output — regenerate with npm run build
+dist/
+dist-ssr/
+*.local
+
+# Env and secrets
+.env
+.env.local
+.env.*.local
+
+# Logs and caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm
+.eslintcache
+*.tsbuildinfo
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Optional: keep repo small
+*.log

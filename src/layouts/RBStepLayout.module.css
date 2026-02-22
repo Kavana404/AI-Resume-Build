@@ -1,0 +1,53 @@
+.navRow {
+  margin-top: 24px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btnPrimary {
+  padding: 8px 16px;
+  background: var(--color-accent);
+  color: var(--color-bg);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btnSecondary {
+  padding: 8px 16px;
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-muted);
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.btnSecondary:hover {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.btnDisabled {
+  padding: 8px 16px;
+  background: var(--color-bg);
+  color: var(--color-muted);
+  border: 1px solid var(--color-muted);
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: not-allowed;
+}
+
+.statusBadge {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  background: var(--color-bg);
+  color: var(--color-muted);
+}
+
+.statusBadge[data-done="true"] {
+  color: var(--color-accent);
+}
